@@ -1,5 +1,3 @@
-# YANTA Wiki
-
 ## Antecedentes
 
 * Uno
